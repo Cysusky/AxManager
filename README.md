@@ -147,3 +147,10 @@ Contributions are welcome. Open an issue, send a pull request, or start a discus
 Licensed under the [Apache License 2.0](LICENSE). Third-party code, bundled binaries and libraries are listed with their licenses in [NOTICE](NOTICE).
 
 AxManager is not affiliated with Shizuku and does not claim to be an official replacement.
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
