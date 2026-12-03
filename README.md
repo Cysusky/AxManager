@@ -154,3 +154,11 @@ Review config carefully before applying to production.
 Hardening is your own responsibility.
 ## 📄 License
 MIT
+
+
+## 🖥 Local Only
+This project is designed for local deployment.
+No official hosted service provided.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
